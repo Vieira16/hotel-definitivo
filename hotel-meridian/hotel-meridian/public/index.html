@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hotel Meridian – Reserve online</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>try{var p=JSON.parse(localStorage.getItem('prefs')||'{}');if(p.theme=='light'||p.theme=='dark')document.documentElement.dataset.theme=p.theme}catch(e){}</script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="#/">Hotel <b>Meridian</b></a>
+    <nav aria-label="Principal">
+      <a href="#/">Quartos</a>
+      <a href="#/acompanhar">Minha reserva</a>
+      <a href="#/admin">Administração</a>
+      <button class="iconb" id="themebtn" aria-label="Alternar tema (automático, claro, escuro)">◐</button>
+      <button class="iconb" id="setbtn" aria-label="Personalizar o site">⚙</button>
+      <button class="cartb" id="cartbtn" aria-label="Abrir carrinho">Carrinho<span id="cc">0</span></button>
+    </nav>
+  </header>
+
+  <main id="view" tabindex="-1"></main>
+
+  <footer>
+    <b>Hotel Meridian</b>
+    <span>Av. Atlântica, 1500, Rio de Janeiro</span>
+    <span>Projeto acadêmico com dados fictícios.</span>
+  </footer>
+
+  <dialog id="dlg"></dialog>
+  <div id="toasts" role="status" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
