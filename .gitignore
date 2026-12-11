@@ -1,0 +1,5 @@
+node_modules/
+hotel.db
+hotel.db-*
+backup-*.db
+.env
